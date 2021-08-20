@@ -140,8 +140,6 @@ Also confusing is the 'pistol operator' to assign the first and only element of 
   *Figure 1.5-2.3*
   ***
 </details>
-
-Yes
 <br/>
 
 # Semicolons
